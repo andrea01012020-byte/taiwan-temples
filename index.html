@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=5">
+<title>台灣熱門宮廟</title>
+<meta name="description" content="Q版文化風台灣熱門宮廟互動網站">
+<meta property="og:title" content="台灣熱門宮廟">
+<meta property="og:description" content="22間台灣熱門宮廟、主神、官網與Google地圖導航">
+<meta property="og:type" content="website">
+<meta property="og:image" content="preview.png">
+<style>
+:root{--red:#9f2416;--gold:#d5a63a;--green:#276c59;--cream:#fff8e7;--ink:#34251b}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:linear-gradient(#f9edd2,#eef7ef);color:var(--ink);font-family:Arial,"Microsoft JhengHei",sans-serif;font-size:19px}
+.topbar{position:sticky;top:0;z-index:100;background:rgba(91,32,17,.96);padding:10px;box-shadow:0 4px 18px rgba(0,0,0,.24)}
+.nav{max-width:1200px;margin:auto;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.nav a,.music{border:1px solid #f6d27b;background:#fff7dd;color:#6d2518;border-radius:999px;padding:9px 13px;text-decoration:none;font-size:18px;font-weight:700;cursor:pointer}
+.hero{max-width:1200px;margin:18px auto;background:#fff;border-radius:24px;padding:12px;box-shadow:0 8px 28px rgba(0,0,0,.16)}
+.hero img{width:100%;display:block;border-radius:16px}
+.title{text-align:center;color:var(--red);font-size:34px;margin:30px 12px 8px}
+.subtitle{text-align:center;font-size:20px;margin:0 12px 24px}
+.grid{max-width:1200px;margin:auto;padding:0 18px 34px;display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:16px}
+.card{position:relative;display:flex;gap:14px;background:rgba(255,255,255,.95);border:2px solid #ead2a2;border-radius:18px;padding:16px;box-shadow:0 5px 16px rgba(90,50,20,.1);transition:.22s}
+.card:hover{transform:translateY(-3px);box-shadow:0 8px 22px rgba(90,50,20,.18);border-color:var(--gold)}
+.num{position:absolute;left:10px;top:10px;width:34px;height:34px;border-radius:50%;background:var(--red);color:white;display:grid;place-items:center;font-weight:800}
+.avatar{min-width:86px;height:86px;border-radius:50%;display:grid;place-items:center;font-size:45px;background:radial-gradient(circle,#fff8cf,#e8b84e);border:3px solid #d8a239;margin-top:28px}
+.info h3{font-size:25px;color:var(--red);margin:4px 0 8px}
+.info p{margin:4px 0}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.actions a{padding:9px 12px;border-radius:10px;text-decoration:none;font-size:18px;font-weight:700}
+.official{background:var(--red);color:white}
+.maps{background:var(--green);color:white}
+.glow{animation:glow .35s ease}
+@keyframes glow{50%{box-shadow:0 0 0 4px rgba(218,169,42,.75)}}
+.tip{position:fixed;z-index:200;display:none;right:16px;bottom:18px;background:#5e2515;color:#fff;padding:12px 16px;border-radius:14px;border:2px solid #f0c65e;font-size:18px}
+footer{text-align:center;background:#5e2515;color:white;padding:20px;font-size:18px}
+@media(max-width:640px){
+ body{font-size:18px}
+ .nav a,.music{font-size:17px;padding:8px 10px}
+ .title{font-size:29px}
+ .grid{grid-template-columns:1fr;padding:0 10px 28px}
+ .card{padding:14px}
+ .avatar{min-width:70px;height:70px;font-size:37px}
+ .info h3{font-size:22px}
+}
+</style>
+</head>
+<body>
+<audio id="bgm" loop preload="none"><source src="music.mp3" type="audio/mpeg"></audio>
+
+<header class="topbar">
+<nav class="nav">
+  <a href="#top">🏠 首頁</a>
+  <a href="#temples">🛕 全國熱門宮廟</a>
+  <a href="#temples">💰 財神廟</a>
+  <a href="#temples">❤️ 月老廟</a>
+  <a href="https://www.google.com/maps/search/?api=1&query=台灣宮廟" target="_blank">📍 Google地圖</a>
+  <button class="music" id="musicBtn">🎵 播放音樂</button>
+</nav>
+</header>
+
+<main id="top">
+<section class="hero">
+<img src="preview.png" alt="台灣熱門宮廟Q版文化風地圖">
+</section>
+
+<h1 class="title" id="temples">台灣熱門宮廟</h1>
+<p class="subtitle">Q版主神 × 台灣文化 × 官網與導航連結</p>
+
+<section class="grid">
+
+    <article class="card" id="temple-1">
+      <div class="num">1</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>花蓮慈惠堂</h3>
+        <p>主神：瑤池金母</p>
+        <p>地點：花蓮市</p>
+        <div class="actions">
+          <a class="official" href="https://tsuhui.com.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=花蓮慈惠堂" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-2">
+      <div class="num">2</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>宜蘭頭城慶雲宮</h3>
+        <p>主神：玉皇上帝</p>
+        <p>地點：宜蘭縣頭城鎮</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=宜蘭頭城慶雲宮" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=宜蘭頭城慶雲宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-3">
+      <div class="num">3</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>宜蘭三清宮</h3>
+        <p>主神：三清道祖</p>
+        <p>地點：宜蘭縣冬山鄉</p>
+        <div class="actions">
+          <a class="official" href="https://sanching.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=宜蘭三清宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-4">
+      <div class="num">4</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>宜蘭協天廟</h3>
+        <p>主神：關聖帝君</p>
+        <p>地點：宜蘭縣礁溪鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.sttemple.org/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=宜蘭協天廟" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-5">
+      <div class="num">5</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>新莊地藏庵</h3>
+        <p>主神：地藏王菩薩</p>
+        <p>地點：新北市新莊區</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=新莊地藏庵" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=新莊地藏庵" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-6">
+      <div class="num">6</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>新竹仙山協靈宮</h3>
+        <p>主神：九天玄女</p>
+        <p>地點：苗栗縣獅潭鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=仙山協靈宮" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=新竹仙山協靈宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-7">
+      <div class="num">7</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>嘉義九華山地藏庵</h3>
+        <p>主神：地藏王菩薩</p>
+        <p>地點：嘉義市</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=嘉義九華山地藏庵" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=嘉義九華山地藏庵" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-8">
+      <div class="num">8</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>新港奉天宮</h3>
+        <p>主神：天上聖母</p>
+        <p>地點：嘉義縣新港鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.hsinkangmazu.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=新港奉天宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-9">
+      <div class="num">9</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>北港朝天宮</h3>
+        <p>主神：天上聖母</p>
+        <p>地點：雲林縣北港鎮</p>
+        <div class="actions">
+          <a class="official" href="https://www.matsu.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=北港朝天宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-10">
+      <div class="num">10</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>北港武德宮</h3>
+        <p>主神：武財神</p>
+        <p>地點：雲林縣北港鎮</p>
+        <div class="actions">
+          <a class="official" href="https://www.wude.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=北港武德宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-11">
+      <div class="num">11</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>白沙屯拱天宮</h3>
+        <p>主神：天上聖母</p>
+        <p>地點：苗栗縣通霄鎮</p>
+        <div class="actions">
+          <a class="official" href="https://www.baishatunmazu.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=白沙屯拱天宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-12">
+      <div class="num">12</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>山邊媽祖</h3>
+        <p>主神：天上聖母</p>
+        <p>地點：彰化縣芬園鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=山邊媽祖" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=山邊媽祖" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-13">
+      <div class="num">13</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>大甲鎮瀾宮</h3>
+        <p>主神：天上聖母</p>
+        <p>地點：台中市大甲區</p>
+        <div class="actions">
+          <a class="official" href="https://www.dajiamazu.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=大甲鎮瀾宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-14">
+      <div class="num">14</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>埔里地母廟</h3>
+        <p>主神：地母至尊</p>
+        <p>地點：南投縣埔里鎮</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=埔里寶湖宮天地堂地母廟" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=埔里地母廟" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-15">
+      <div class="num">15</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>雲林海清宮</h3>
+        <p>主神：閻羅天子</p>
+        <p>地點：雲林縣四湖鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=雲林海清宮" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=雲林海清宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-16">
+      <div class="num">16</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>四湖參天宮</h3>
+        <p>主神：關聖帝君</p>
+        <p>地點：雲林縣四湖鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=四湖參天宮" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=四湖參天宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-17">
+      <div class="num">17</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>葫蘆山驪山老母</h3>
+        <p>主神：驪山老母</p>
+        <p>地點：雲林縣</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=葫蘆山驪山老母" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=葫蘆山驪山老母" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-18">
+      <div class="num">18</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>半山岩紫雲寺</h3>
+        <p>主神：觀世音菩薩</p>
+        <p>地點：台南市白河區</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=半山岩紫雲寺" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=半山岩紫雲寺" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-19">
+      <div class="num">19</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>台南南鯤鯓代天府</h3>
+        <p>主神：五府千歲</p>
+        <p>地點：台南市北門區</p>
+        <div class="actions">
+          <a class="official" href="https://www.nkstemple.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=台南南鯤鯓代天府" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-20">
+      <div class="num">20</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>東港東隆宮</h3>
+        <p>主神：溫府千歲</p>
+        <p>地點：屏東縣東港鎮</p>
+        <div class="actions">
+          <a class="official" href="https://www.donglong.org.tw/" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=東港東隆宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-21">
+      <div class="num">21</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>屏東西岐城</h3>
+        <p>主神：玄天上帝</p>
+        <p>地點：屏東縣竹田鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=屏東西岐城" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=屏東西岐城" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+    <article class="card" id="temple-22">
+      <div class="num">22</div>
+      <div class="avatar">🏯</div>
+      <div class="info">
+        <h3>車城福安宮</h3>
+        <p>主神：福德正神</p>
+        <p>地點：屏東縣車城鄉</p>
+        <div class="actions">
+          <a class="official" href="https://www.google.com/maps/search/?api=1&query=車城福安宮" target="_blank" rel="noopener">前往官方網站</a>
+          <a class="maps" href="https://www.google.com/maps/search/?api=1&query=車城福安宮" target="_blank" rel="noopener">Google 地圖導航</a>
+        </div>
+      </div>
+    </article>
+    
+</section>
+</main>
+
+<div class="tip" id="tip">前往官方網站</div>
+<footer>莊惠椒整理｜2026-07-13</footer>
+
+<script>
+const bgm=document.getElementById('bgm');
+const musicBtn=document.getElementById('musicBtn');
+const tip=document.getElementById('tip');
+let musicStarted=false;
+
+async function startMusic(){
+  if(!musicStarted){
+    try{bgm.volume=.28;await bgm.play();musicStarted=true;musicBtn.textContent='⏸ 暫停音樂'}catch(e){}
+  }
+}
+
+musicBtn.addEventListener('click',async()=>{
+  if(bgm.paused){await startMusic(); if(musicStarted) await bgm.play(); musicBtn.textContent='⏸ 暫停音樂'}
+  else{bgm.pause();musicBtn.textContent='🎵 播放音樂'}
+});
+
+document.querySelectorAll('.official,.maps').forEach(link=>{
+  link.addEventListener('mouseenter',()=>{tip.style.display='block'});
+  link.addEventListener('mouseleave',()=>{tip.style.display='none'});
+  link.addEventListener('click',async()=>{
+    await startMusic();
+    const card=link.closest('.card');
+    card.classList.remove('glow'); void card.offsetWidth; card.classList.add('glow');
+  });
+});
+</script>
+</body>
+</html>
